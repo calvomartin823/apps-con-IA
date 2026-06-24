@@ -1,0 +1,6 @@
+{
+  "name": "CAPCUT PRO",
+  "description": "Plataforma educativa para acceder a la herramienta CAPCUT PRO, descargar archivos, ver tutoriales y unirse al grupo de soporte.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
